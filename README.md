@@ -8,7 +8,6 @@ Site responsivo dedicado a fórmulas fascinantes de geometria, teoria dos númer
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/math-formulas-site)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/math-formulas-site)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/math-formulas-site)
-![Link Checker](https://github.com/gabrielaraujo-eng/math-formulas-site/actions/workflows/link-checker.yml/badge.svg)
 ![Deploy Status](https://github.com/gabrielaraujo-eng/math-formulas-site/actions/workflows/pages.yml/badge.svg)
 
 ## Funcionalidades
