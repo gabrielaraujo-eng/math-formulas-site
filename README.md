@@ -18,16 +18,6 @@ Site responsivo dedicado a fórmulas fascinantes de geometria, teoria dos númer
 
 HTML5 semântico, CSS3, JavaScript Vanilla e Google Fonts.
 
-## Executar localmente
-
-```bash
-git clone https://github.com/gabrielaraujo-eng/math-formulas-site.git
-cd math-formulas-site
-python3 -m http.server 8000
-```
-
-Acesse <http://localhost:8000> no navegador.
-
 ## GitHub Pages
 
 O workflow em `.github/workflows/pages.yml` já publica o conteúdo da raiz do projeto. Para ativar a publicação pela primeira vez, abra **Settings → Pages** no repositório e selecione **GitHub Actions** como fonte. Os próximos pushes na branch `main` serão publicados automaticamente.
