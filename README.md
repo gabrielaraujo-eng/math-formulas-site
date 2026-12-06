@@ -1,4 +1,6 @@
 # Site de Fórmulas Matemáticas
+![Banner do Site de Fórmulas Matemáticas](og-share.png)
+
 
 Site responsivo dedicado a fórmulas fascinantes de geometria, teoria dos números e matemática recreativa. Inclui visualizações, explicações e uma calculadora interativa de números primos.
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/math-formulas-site)
